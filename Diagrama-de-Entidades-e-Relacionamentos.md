@@ -1,1 +1,1 @@
-![Diagrama ER (1)](https://github.com/user-attachments/assets/f4a11e2b-a917-42e5-856d-943b4f564243)
+![Diagrama ER (2)](https://github.com/user-attachments/assets/f3c02992-cc0e-42db-a859-e8c753319244)

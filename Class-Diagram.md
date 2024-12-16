@@ -1,1 +1,1 @@
-![Envie ai drawio (1)](https://github.com/user-attachments/assets/806b5b0d-4d39-4f57-bb97-241473d366a4)
+![Envie ai drawio](https://github.com/user-attachments/assets/8ba65a32-e7f8-4562-8b6d-8a5dd68ffb0c)

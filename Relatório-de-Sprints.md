@@ -1,5 +1,3 @@
-# Relatório de Sprints
-
 ## Sprint 02 (28/11 - 11/12)
 
 ### Doc

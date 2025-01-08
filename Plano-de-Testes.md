@@ -1,4 +1,4 @@
-# Lista de Transmissão
+# Módulo de Lista de Transmissão
 
 ## 1. ID da Lista
 
@@ -66,7 +66,7 @@
 | TC001 | DD/MM/AAAA | [Testador] | [Passou/Falhou] | [Notas] |
 
 
-# Criação de Rotinas
+# Módulo de Criação de Rotinas
 
 ## 1. Título da Rotina
 
@@ -149,7 +149,7 @@
 |---------------------|------------------|---------------|---------|-------------|
 | TC001 | DD/MM/AAAA | [Testador] | [Passou/Falhou] | [Notas] |
 
-# Casos de Teste - Módulo de Mensagens
+# Módulo de Mensagens
 
 ## 1. Envio de Mensagem
 
@@ -198,7 +198,7 @@
 | TC001 | DD/MM/AAAA | [Testador] | [Passou/Falhou] | [Notas] |
 
 
-# Casos de Teste - Funcionalidades de Chat
+# Funcionalidades de Chat
 
 ## 1. Criação/Seleção de Chat
 

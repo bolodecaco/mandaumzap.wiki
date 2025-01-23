@@ -5,3 +5,4 @@
 ![image](https://github.com/user-attachments/assets/e89f3577-e62c-4c4e-bf7b-f82605b9acc0)
 
 ## Cronograma do Escopo do Projeto
+![image](https://github.com/user-attachments/assets/fe230ae3-edbc-400d-a74a-b5a4ce4f5b25)
